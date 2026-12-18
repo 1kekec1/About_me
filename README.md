@@ -1,5 +1,5 @@
 # About me
-<!--👋 Hi! I'm Maj Poljšak.
+!--👋 Hi! I'm Maj Poljšak.
 💻 I'm an aspiring programmer currently learning programming and improving my skills through different projects.
 
 🚀 About Me
